@@ -1,6 +1,6 @@
 {
   "name": "smartalex",
-  "description": "Run your SmartAlex AI phone team from Claude Code: voice agents and what they know, call transfers, API tools and connected apps, contacts, campaigns, calls and callbacks, automations and Instagram and Facebook comment replies, phone numbers, team, report emails, analytics, deals, webhooks and the website widget.",
+  "description": "Run your SmartAlex AI phone team from Claude: voice agents and what they know, call transfers, API tools and connected apps, contacts, campaigns, calls and callbacks, automations and Instagram and Facebook comment replies, phone numbers, team, report emails, analytics, deals, webhooks and the website widget.",
   "version": "0.4.3",
   "author": {
     "name": "SmartAlex",
@@ -10,5 +10,7 @@
   "homepage": "https://docs.getsmartalex.com/mcp/overview",
   "repository": "https://github.com/The-RCS-Group/smartalex-plugin",
   "license": "MIT",
+  "privacyPolicyUrl": "https://getsmartalex.com/legal/privacy",
+  "icon": "./assets/icon-1024.png",
   "keywords": ["voice agent", "phone", "calls", "campaigns", "crm", "widget", "mcp"]
 }
