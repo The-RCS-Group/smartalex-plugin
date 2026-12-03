@@ -10,7 +10,7 @@
   "repository": "https://github.com/The-RCS-Group/smartalex-plugin",
   "license": "MIT",
   "keywords": ["voice agent", "phone", "calls", "campaigns", "crm", "widget", "mcp"],
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo-adaptive.svg",
   "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }
