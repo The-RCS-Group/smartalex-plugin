@@ -10,6 +10,18 @@
   "homepage": "https://docs.getsmartalex.com/mcp/overview",
   "license": "MIT",
   "privacyPolicyUrl": "https://getsmartalex.com/legal/privacy",
-  "icon": "./assets/icon-1024.png",
-  "keywords": ["voice agent", "receptionist", "phone", "calls", "crm", "mcp"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "voice agent",
+    "receptionist",
+    "phone",
+    "calls",
+    "crm",
+    "mcp"
+  ],
+  "displayName": "SmartAlex",
+  "repository": "https://github.com/The-RCS-Group/smartalex-plugin",
+  "supportUrl": "https://getsmartalex.com/support",
+  "termsOfServiceUrl": "https://getsmartalex.com/legal/terms",
+  "documentationUrl": "https://docs.getsmartalex.com/mcp/overview"
 }
