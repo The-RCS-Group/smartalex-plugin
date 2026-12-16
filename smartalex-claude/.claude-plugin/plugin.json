@@ -1,6 +1,6 @@
 {
   "name": "smartalex",
-  "description": "Set up and run your SmartAlex AI phone receptionist from Claude: build and edit voice agents and what they know, phone numbers and call transfers, contacts and deals, your team and settings, and read your calls and analytics. It places no calls. The agent always says it is an AI when asked. Call recording is on by default and a workspace can turn it off. The business using SmartAlex must make sure callers are told before they are recorded, as the law where it operates requires (SmartAlex Telephony Notice, section 4.2: getsmartalex.com/legal/telephony); the agent says it for them when the workspace turns on the recording notice, which is off by default.",
+  "description": "Set up and run your SmartAlex AI phone receptionist from Claude: build and edit voice agents and what they know, phone numbers and call transfers, contacts and deals, your team and settings, and read your calls and analytics. It places no calls. The agent always says it is an AI when asked. Call recording is on by default, and the business must tell callers they are recorded where the law requires (SmartAlex Telephony Notice, section 4.2: getsmartalex.com/legal/telephony).",
   "version": "1.0.0",
   "author": {
     "name": "SmartAlex",
