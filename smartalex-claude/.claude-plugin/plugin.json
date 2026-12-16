@@ -10,7 +10,7 @@
   "homepage": "https://docs.getsmartalex.com/mcp/overview",
   "license": "MIT",
   "privacyPolicyUrl": "https://getsmartalex.com/legal/privacy",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/icon-1024.png",
   "keywords": [
     "voice agent",
     "receptionist",
